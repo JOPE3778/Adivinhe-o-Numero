@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo de Adivinhação</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Jogo de Adivinhação</h1>
+        {% if nivel %}
+        <h2>Nível {{ nivel }}</h2>
+        {% endif %}
+        <p class="mensagem">{{ mensagem }}</p>
+        <form method="POST">
+            <input type="text" name="palpite" placeholder="Digite seu palpite..." autofocus required>
+            <button type="submit">Tentar</button>
+        </form>
+    </div>
+</body>
+</html>
